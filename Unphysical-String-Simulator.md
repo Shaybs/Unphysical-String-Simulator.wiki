@@ -1,17 +1,9 @@
-Welcome to the Unphysical-String-Simulator wiki!
+Description: An unphysical string simulator is one which can simulate strings sounds that are not possible in the physical world. For example, it is not possible to have string vibrate and evaporate at the same time. The effect of reducing mass is not exactly like the evaporation of a string but similar to that of an evaporating string.
 
-Add ability view simulation.
+How was this simulator made?
 
-Add ability to listen to audio.
+First a 3-4 node string was simulated from existing code. Then the ability to view simulations and listen to the output of vibrations was added. This was followed by adding the ability to record the videos and audio generated. Then the simulator was modified to be able to generate a audio and video simulations with a random number of nodes. Then effects of friction and air resistance was added. Then guitar like specific mass and length values were used. After this point a physical musical simulator had been created and it was followed with tests to existing simulators which matched both in sound and visual vibrations. To take this simulator to a step beyond and into the real of an unphysical simulator, the ability to vary mass and interaction values was added.
 
-Add ability to record audio.
+Finally a user friendly GUI was added to seek user inputs such as the number of nodes, sampling rate, frame skips (of video), simulation time, medium of vibration (air, water, honey, etcetera), whether a video should be simulated and whether an audio file should be saved.
 
-Add ability to record video.
-
-Extend physical simulator from a few nodes to multiple nodes.
-
-Add ability to vary interaction values.
-
-Add specific guitar-like mass and length values.
-
-Seek user inputs such as the number of nodes, sampling rate, frame skips (of video), simulation time, medium of vibration (air, water, honey, etcetera), whether a video should be simulated and whether an audio file should be saved.
+All in all, it was a really fun (and ridiculously difficult) exercise as everything was done almost entirely unaided with some directional advice being provided by my BEng Project supervisor, John Szymanski (a brilliant lecturer and man).
