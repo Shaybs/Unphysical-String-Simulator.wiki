@@ -8,4 +8,4 @@ Finally a user friendly GUI was added to seek user inputs such as the number of 
 
 All in all, it was a really fun (and ridiculously difficult) exercise as everything was done almost entirely unaided with some directional advice being provided by my BEng Project supervisor, John Szymanski (a brilliant lecturer and man).
 
-I went a step further and extended it to 2 dimensions and created a morphing instrument (drum to string and vice versa). Further extensions to that simulator is also possible, however that is a totally subject in it of itself.
+I went a step further and extended it to 2 dimensions and created a morphing instrument (drum to string and vice versa). Further extensions to that simulator is also possible, however that is a totally different subject in it of itself.
