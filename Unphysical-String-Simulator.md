@@ -6,7 +6,7 @@ First a 3-4 node string was simulated from existing code. Then the ability to vi
 
 Finally a user friendly GUI was added to seek user inputs such as the number of nodes, sampling rate, frame skips (of video), simulation time, medium of vibration (air, water, honey, etcetera), whether a video should be simulated and whether an audio file should be saved.
 
-https://ibb.co/k3x7uJ
+![](https://ibb.co/k3x7uJ)
 https://ibb.co/i6RNTd
 https://ibb.co/mNRd1y
 https://ibb.co/huuWMy
