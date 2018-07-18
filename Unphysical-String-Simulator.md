@@ -6,8 +6,7 @@ First a 3-4 node string was simulated from existing code. Then the ability to vi
 
 Finally a user friendly GUI was added to seek user inputs such as the number of nodes, sampling rate, frame skips (of video), simulation time, medium of vibration (air, water, honey, etcetera), whether a video should be simulated and whether an audio file should be saved.
 
-![The GUI](https://drive.google.com/file/d/1jxboav6ZkKF9DpyCt2xPFi1DF6h7zbem/view?usp=sharing)
-
+![BigBoi](https://drive.google.com/file/d/1jxboav6ZkKF9DpyCt2xPFi1DF6h7zbem/view?usp=sharing)
 
 All in all, it was a really fun (and ridiculously difficult) exercise as everything was done almost entirely unaided with some directional advice being provided by my BEng Project supervisor, John Szymanski (a brilliant lecturer and man).
 
