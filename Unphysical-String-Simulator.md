@@ -10,7 +10,7 @@ All in all, it was a really fun (and ridiculously difficult) exercise as everyth
 
 I went a step further and extended it to 2 dimensions and created a morphing instrument (drum to string and vice versa). Further extensions to that simulator is also possible, however that is a totally different subject in it of itself.
 
-Video demonstrations are available on the links provided below:
+Video demonstrations are available on the links provided below.
 Unphysical String Simulator: https://youtu.be/D5NycsnPQg4
 Unphysical Membrane Simulator: https://youtu.be/PMb4LhxieRU
 Unphysical Instrument Morpher: https://youtu.be/_orJmCD9WS0
