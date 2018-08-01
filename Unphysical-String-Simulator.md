@@ -6,11 +6,11 @@ First a 3-4 node string was simulated from existing code. Then the ability to vi
 
 Finally a user friendly GUI was added to seek user inputs such as the number of nodes, sampling rate, frame skips (of video), simulation time, medium of vibration (air, water, honey, etcetera), whether a video should be simulated and whether an audio file should be saved.
 
-![GUI](https://ibb.co/k3x7uJ)
-![GUI](https://ibb.co/i6RNTd)
-![Unphysical Simulation](https://ibb.co/mNRd1y)
-![Unphysical Simulation](https://ibb.co/huuWMy)
-
 All in all, it was a really fun (and ridiculously difficult) exercise as everything was done almost entirely unaided with some directional advice being provided by my BEng Project supervisor, John Szymanski (a brilliant lecturer and man).
 
 I went a step further and extended it to 2 dimensions and created a morphing instrument (drum to string and vice versa). Further extensions to that simulator is also possible, however that is a totally different subject in it of itself.
+
+Video demonstrations are available on the links provided below:
+Unphysical String Simulator: https://youtu.be/D5NycsnPQg4
+Unphysical Membrane Simulator: https://youtu.be/PMb4LhxieRU
+Unphysical Instrument Morpher: https://youtu.be/_orJmCD9WS0
